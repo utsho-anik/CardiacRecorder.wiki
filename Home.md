@@ -18,7 +18,7 @@ Here details about android application 'CardiacRecorder' can be found.
 </tr>
 <tr>
    <td>Roll: 1907058</td>
-   <td>Roll: 1905043</td>
+   <td>Roll: 1907043</td>
 </tr>
 <tr>
    <td>Github Profile: <a href="https://github.com/utsho-anik">Anik</a></td>
