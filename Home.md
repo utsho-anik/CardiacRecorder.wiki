@@ -9,7 +9,7 @@ Here details about android application 'CardiacRecorder' can be found.
 # Team Members
 <table>
  <tr>
-   <td><img src = "https://user-images.githubusercontent.com/51283472/181576797-63d6820e-cfef-48c7-b34a-48894243b3f8.jpg" height="400px" width="400px"/></td>
+   <td><img src = "https://scontent.fcgp28-1.fna.fbcdn.net/v/t39.30808-6/296261513_789638912030674_6030408272273186918_n.jpg?_nc_cat=109&ccb=1-7&_nc_sid=174925&_nc_ohc=NDsFOjPQvToAX-a7FEM&_nc_ht=scontent.fcgp28-1.fna&oh=00_AfCyvj_V4JVayNFOcLN6Prf9FS0hevUEazHxC8yUrZzW6Q&oe=64AAEE5B" height="400px" width="400px"/></td>
    <td><img src = "https://user-images.githubusercontent.com/51283472/181577873-5c0d5b4d-d4a0-41ef-8b35-6046a33b07de.jpg" height="400px" width="400px"/></td>
  </tr>
  <tr>
