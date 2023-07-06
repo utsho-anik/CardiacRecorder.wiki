@@ -33,6 +33,6 @@ Here details about android application 'CardiacRecorder' can be found.
 
 
 # Final Project Video
-* <a href = "[WhatsApp Video 2023-07-06 at 12.27.28.mp4](https://drive.google.com/drive/folders/1atLTvM87UoWM0xbQ657Ty1cWu0HqcmMb?usp=sharing)">'CardiacRecorder'</a>
+* <a href = "[WhatsApp Video 2023-07-06 at 12.27.28.mp4](https://drive.google.com/drive/folders/1atLTvM87UoWM0xbQ657Ty1cWu0HqcmMb?usp=sharing)">CardiacRecorder</a>
 
 
