@@ -32,7 +32,7 @@ Here details about android application 'CardiacRecorder' can be found.
 * <a href="https://user-images.githubusercontent.com/51283472/181614091-66630ca8-d9fa-4766-978b-1a2bec768ac1.jpg">Mockup</a>
 
 
-# Final Project Video
+# Final Project
 * <a href = "https://drive.google.com/drive/folders/1atLTvM87UoWM0xbQ657Ty1cWu0HqcmMb?usp=sharing">CardiacRecorder</a>
 
 
