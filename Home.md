@@ -27,7 +27,7 @@ Here details about android application 'CardiacRecorder' can be found.
 </table>
 
 # Important Links
-* <a href="https://user-images.githubusercontent.com/51283472/181580080-c4115dc3-e47e-4b18-b289-3b8a8c60f07e.png">UML Diagram</a>
+* <a href="https://raw.githubusercontent.com/utsho-anik/CardiacRecorder/main/Images/UML.png">UML Diagram</a>
 * <a href="https://utsho-anik.github.io/CardiacRecorderDoc/com/example/cardiacrecorder/package-summary.html">JavaDoc</a>
 * <a href="https://drive.google.com/drive/folders/1bVQN_WUbJadBjwhLu9xz3iGv7HkrDdHT?usp=sharing">Mockup</a>
 
