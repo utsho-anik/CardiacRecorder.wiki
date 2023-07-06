@@ -33,9 +33,6 @@ Here details about android application 'CardiacRecorder' can be found.
 
 
 # Final Project Video
-* <a href = "https://youtu.be/fOVthpWgMOY">Final 'CardiacRecorder' app demo</a>
+* <a href = "[WhatsApp Video 2023-07-06 at 12.27.28.mp4](https://drive.google.com/drive/folders/1atLTvM87UoWM0xbQ657Ty1cWu0HqcmMb?usp=sharing)">'CardiacRecorder'</a>
 
-# Testing Video (UI,Intent,Continuous Integration Testing)
-* <a href = "https://youtu.be/now2cuWAtAU">UI Testing Video</a>
-* <a href = "https://youtu.be/ufX6g1FCQmg">Unit and Continuous Integration Testing Video</a>
 
